@@ -1,4 +1,3 @@
-Welcome to the ECUMaster-Black-ESP32-Bluetooth-Display wiki!
 # 🚗 ECUMaster Black + ESP32 Bluetooth Display
 
 [![ESP32](https://img.shields.io/badge/board-ESP32-blue.svg)](https://www.espressif.com/en/products/socs/esp32)
@@ -64,6 +63,9 @@ This project interfaces the **ECUMaster Black ECU** with an **ESP32** to create 
 **Q:** Blurry text?  
 **A:** Check lv_conf.h - LV_COLOR_16_SWAP
 
+**Q:** Font size not working?  
+**A:** Check lv_conf.h - Enable the required font sizes. 
+
 ---
 
 ### 🧰 Hardware Used
@@ -79,7 +81,7 @@ This project interfaces the **ECUMaster Black ECU** with an **ESP32** to create 
 
 ### 📽️ Demo
 
-[🎬 View Demo on Imgur](https://imgur.com/a/ajaXTuj)
+[🎬 View Demo on JumpShare](https://jumpshare.com/s/iN8ujgNTJGvjnUhCfg7O)
 
 ---
 
