@@ -193,7 +193,7 @@ Especially important in noisy RF environments or when reconnecting mid-drive.
 
 ## 📺 Demo
 
-![Display](Docs/display.jpg)
+![Display](https://github.com/danuecumaster/ECUMaster-Black-ESP32-Bluetooth-Dashboard-Logger/blob/main/Docs/display.jpg)
 
 [YouTube](https://youtu.be/EzVEeiy3vmI)
 
