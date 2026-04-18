@@ -233,7 +233,7 @@ This updates the RTC with the correct compile-time and restores accurate timesta
 
 ## 📺 Demo
 
-![Display](Docs/display.jpg)
+![Display](https://raw.githubusercontent.com/danuecumaster/ECUMaster-Black-ESP32-Bluetooth-Dashboard-Logger/main/Docs/display.jpg)
 
 [YouTube](https://youtu.be/EzVEeiy3vmI)
 
